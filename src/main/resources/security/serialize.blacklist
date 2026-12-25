@@ -165,6 +165,7 @@ org.springframework.beans.factory.config.MethodInvokingFactoryBean
 org.thymeleaf.
 org.yaml.snakeyaml.tokens.
 pstore.shaded.org.apache.commons.collections.
+scala.sys.process.
 sun.print.
 sun.rmi.server.
 sun.rmi.transport.
